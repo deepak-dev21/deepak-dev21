@@ -1,5 +1,5 @@
 # 💫 About Me:
-Aspiring full-stack developer with foundational skills in React, MERN, and Django, <br>supported by core programming knowledge in C, C++, and Java, <br>and a strong willingness to learn.
+Full-stack developer with foundational skills in React, MERN, and Django, <br>supported by core programming knowledge in C, C++, and Java, <br>and a strong willingness to learn.
 
 
 # 💻 Tech Stack:
