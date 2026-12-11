@@ -62,17 +62,10 @@
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+![](https://github-readme-stats.shion.dev/api?username=deepak-dev21&theme=radical&hide_border=false&include_all_commits=true)<br/>
+![](https://streak-stats.demolab.com/?user=deepak-dev21&theme=radical&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=deepak-dev21&theme=radical&hide_border=false&include_all_commits=true&layout=compact)
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deepak-dev21&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepak-dev21&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=deepak-dev21&theme=tokyonight&hide_border=true&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" />
-
-</div>
 
 
 ## 🔥 What Excites Me?
@@ -104,10 +97,11 @@
 
 ## 🟢 Contribution Activity
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=deepak-dev21&bg_color=1a1b27&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" width="100%" />
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=deepak-dev21&limit=5&theme=dark&combine_all_yearly_contributions=true)
+---
 
-</div>
+
 
 ### My Coding Journey
 
