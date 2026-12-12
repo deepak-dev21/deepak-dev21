@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=deepak-dev21&label=PROFILE+VIEWS&color=00C896&style=flat" />
+
 
 </div>
 
